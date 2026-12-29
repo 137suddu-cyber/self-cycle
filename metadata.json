@@ -1,0 +1,6 @@
+{
+  "name": "VeloTwin",
+  "description": "Minimalist 3D simulation and digital-twin for a self-balancing autonomous bicycle with computer vision tracking, regenerative braking, live camera feed, GPS route planning, theft lock, and researched hardware BOM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
